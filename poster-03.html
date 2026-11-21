@@ -2,26 +2,27 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Poster 03 — The Perfect Lap</title>
+<title>Poster 03 — Neon City</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;700&display=swap" rel="stylesheet">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: #faf7f2; display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 40px; font-family: 'Inter', sans-serif; }
-  .poster { width: 420px; height: 590px; position: relative; overflow: hidden; background: #faf7f2; box-shadow: 0 40px 100px rgba(0,0,0,.1); }
-  .poster img { position: absolute; top: 60px; left: 40px; right: 40px; height: 55%; object-fit: cover; object-position: center 40%; }
-  .title { position: absolute; bottom: 110px; left: 40px; font-family: 'Fraunces', serif; font-size: 2.6rem; font-weight: 700; line-height: 1.05; letter-spacing: -1px; max-width: 80%; }
-  .title em { font-style: italic; font-weight: 400; color: #8a6a3a; }
-  .tag { position: absolute; bottom: 60px; left: 40px; font-size: .65rem; letter-spacing: 3px; color: #888; text-transform: uppercase; }
-  .meta { position: absolute; bottom: 30px; left: 40px; right: 40px; font-size: .6rem; letter-spacing: 2px; color: #aaa; border-top: 1px solid #ddd; padding-top: 10px; display: flex; justify-content: space-between; }
+  body { background: #050510; display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 40px; font-family: 'Inter', sans-serif; }
+  .poster { width: 420px; height: 590px; position: relative; overflow: hidden; background: #050510; box-shadow: 0 40px 100px rgba(5,217,232,.2); }
+  .poster img { position: absolute; top: 0; left: 0; width: 100%; height: 65%; object-fit: cover; object-position: center 35%; filter: contrast(1.2) saturate(1.4) brightness(.8); }
+  .ov { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,217,232,.15) 0%, transparent 35%, rgba(255,42,109,.2) 60%, rgba(5,5,16,.95) 100%); }
+  .title { position: absolute; bottom: 100px; left: 24px; font-family: 'Bebas Neue', sans-serif; font-size: 7rem; line-height: .8; letter-spacing: 2px; color: #fff; text-shadow: 0 0 20px rgba(5,217,232,.5), 3px 0 #ff2a6d; }
+  .tag { position: absolute; bottom: 30px; left: 24px; right: 24px; font-size: .65rem; letter-spacing: 4px; color: #05d9e8; text-transform: uppercase; display: flex; justify-content: space-between; }
+  .corner { position: absolute; top: 20px; right: 20px; width: 50px; height: 50px; border: 2px solid #ff2a6d; transform: rotate(45deg); }
 </style>
 </head>
 <body>
 <div class="poster">
-  <img src="lambo_yellow.jpg" alt="Lamborghini Aventador SVJ">
-  <div class="title">The <em>Perfect</em><br>Lap.</div>
-  <div class="tag">Aventador SVJ · 1 of 900 · £7.99</div>
-  <div class="meta"><span>Drive Magazine</span><span>Issue 089 · Autumn 2026</span></div>
+  <img src="car_black.jpg" alt="">
+  <div class="ov"></div>
+  <div class="corner"></div>
+  <div class="title">FURY</div>
+  <div class="tag"><span>Black Edition · 2026</span><span>Nürburgring Tested</span></div>
 </div>
 </body>
 </html>
