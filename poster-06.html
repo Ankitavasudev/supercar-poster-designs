@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Poster 06 — Dark Edition</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #f0ebe0; display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 40px; font-family: 'Inter', sans-serif; }
+  .poster { width: 420px; height: 590px; position: relative; overflow: hidden; background: #f0ebe0; box-shadow: 0 40px 100px rgba(0,0,0,.1); }
+  .poster img { position: absolute; top: 40px; left: 40px; width: calc(100% - 80px); height: 50%; object-fit: cover; object-position: center 40%; }
+  .title { position: absolute; bottom: 120px; left: 40px; font-family: 'Fraunces', serif; font-size: 3rem; font-weight: 700; line-height: 1; letter-spacing: -1px; color: #1a1a1a; }
+  .title span { font-style: italic; font-weight: 400; color: #a07840; }
+  .tag { position: absolute; bottom: 80px; left: 40px; font-size: .65rem; letter-spacing: 3px; color: #888; text-transform: uppercase; }
+  .meta { position: absolute; bottom: 30px; left: 40px; right: 40px; font-size: .6rem; letter-spacing: 2px; color: #aaa; border-top: 1px solid #d8d0c0; padding-top: 12px; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<div class="poster">
+  <img src="car_black.jpg" alt="Black Edition Supercar">
+  <div class="title">Dark <span>Edition.</span></div>
+  <div class="tag">Black Series · Nürburgring Tested · Limited Run</div>
+  <div class="meta"><span>Fury Magazine</span><span>Issue 003 · £10.00</span></div>
+</div>
+</body>
+</html>

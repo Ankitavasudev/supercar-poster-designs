@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Poster 01 — The Future of Speed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;1,9..144,400&family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body { background: #f5f2ec; color: #1a1a1a; font-family: 'Inter', sans-serif; display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 40px; }
+  .poster { width: 420px; height: 590px; position: relative; overflow: hidden; background: #f5f2ec; box-shadow: 0 40px 100px rgba(0,0,0,.12); }
+  .poster img { position: absolute; bottom: 0; left: 0; width: 100%; height: 62%; object-fit: cover; object-position: center 30%; }
+  .rule { position: absolute; top: 40px; left: 40px; right: 40px; height: 1px; background: #1a1a1a; }
+  .title { position: absolute; top: 60px; left: 40px; font-family: 'Fraunces', serif; font-size: 3.6rem; font-weight: 700; line-height: .95; letter-spacing: -1.5px; }
+  .title em { font-style: italic; font-weight: 400; color: #888; }
+  .tag { position: absolute; top: 60px; right: 40px; font-size: .65rem; letter-spacing: 3px; color: #888; text-transform: uppercase; text-align: right; line-height: 1.6; }
+  .caption { position: absolute; bottom: 20px; left: 40px; right: 40px; font-size: .65rem; letter-spacing: 2px; color: #666; text-transform: uppercase; border-top: 1px solid #ccc; padding-top: 12px; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<div class="poster">
+  <img src="ferrari.jpg" alt="Ferrari 812 Superfast">
+  <div class="rule"></div>
+  <div class="title">The Future<br><em>of Speed.</em></div>
+  <div class="tag">ISSUE 042<br>AUTUMN 2026<br>£8.99</div>
+  <div class="caption"><span>Ferrari 812 Superfast · V12</span><span>Maranello, Italy</span></div>
+</div>
+</body>
+</html>
