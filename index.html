@@ -2,37 +2,76 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Supercar Poster Designs — Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,400&family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: #f5f2ec; color: #1a1a1a; font-family: 'Inter', sans-serif; padding: 60px 20px; }
+  body { background: #0a0a0a; color: #fff; font-family: 'Inter', sans-serif; padding: 60px 20px; }
   header { text-align: center; margin-bottom: 60px; }
-  h1 { font-family: 'Fraunces', serif; font-size: 3rem; font-weight: 700; letter-spacing: -1.5px; margin-bottom: 8px; }
-  .sub { font-size: .75rem; letter-spacing: 4px; color: #888; text-transform: uppercase; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px; max-width: 1400px; margin: 0 auto; }
-  .card { text-decoration: none; color: inherit; transition: transform .2s ease; display: block; }
-  .card:hover { transform: translateY(-6px); }
-  .thumb { width: 100%; aspect-ratio: 420/590; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,.1); background: #ddd; }
-  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  h1 { font-family: 'Fraunces', serif; font-size: 3.5rem; font-weight: 700; letter-spacing: -2px; margin-bottom: 8px; }
+  .sub { font-size: .8rem; letter-spacing: 4px; color: #888; text-transform: uppercase; }
+  .filter { display: flex; gap: 12px; justify-content: center; margin-bottom: 40px; flex-wrap: wrap; }
+  .filter button { padding: 8px 20px; background: #111; border: 1px solid #333; color: #888; font-size: .75rem; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; transition: all .2s; }
+  .filter button.active { background: #d4af37; color: #0a0a0a; border-color: #d4af37; font-weight: 600; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px; max-width: 1600px; margin: 0 auto; }
+  .card { text-decoration: none; color: inherit; transition: transform .3s ease; display: block; }
+  .card:hover { transform: translateY(-8px); }
+  .thumb { width: 100%; aspect-ratio: 420/590; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,.3); background: #111; position: relative; }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; }
+  .card:hover .thumb img { transform: scale(1.05); }
   .label { margin-top: 12px; font-size: .7rem; letter-spacing: 3px; color: #888; text-transform: uppercase; text-align: center; }
-  footer { text-align: center; margin-top: 60px; font-size: .7rem; color: #aaa; letter-spacing: 2px; }
+  .car-tag { position: absolute; bottom: 8px; left: 8px; background: rgba(0,0,0,.7); color: #d4af37; font-size: .6rem; letter-spacing: 2px; padding: 4px 8px; text-transform: uppercase; }
+  footer { text-align: center; margin-top: 60px; font-size: .7rem; color: #555; letter-spacing: 2px; text-transform: uppercase; border-top: 1px solid #1a1a1a; padding-top: 30px; }
+  .count { text-align: center; color: #555; font-size: .8rem; margin-bottom: 40px; letter-spacing: 2px; }
 </style>
 </head>
 <body>
 <header>
   <h1>Supercar Poster Designs</h1>
-  <p class="sub">6 Professional Styles · Hire-Ready Portfolio</p>
+  <p class="sub">12 Professional Styles · Ferrari · Lamborghini · Mercedes-AMG · Hire-Ready</p>
 </header>
-<div class="grid">
-  <a class="card" href="poster-01.png"><div class="thumb"><img src="poster-01.png" alt="Apple Minimal" loading="lazy"></div><div class="label">01 · Apple Minimal (Ferrari)</div></a>
-  <a class="card" href="poster-02.png"><div class="thumb"><img src="poster-02.png" alt="Kinfolk Editorial" loading="lazy"></div><div class="label">02 · Kinfolk Editorial (Lambo)</div></a>
-  <a class="card" href="poster-03.png"><div class="thumb"><img src="poster-03.png" alt="Swiss Grid" loading="lazy"></div><div class="label">03 · Swiss Grid (Benz AMG)</div></a>
-  <a class="card" href="poster-04.png"><div class="thumb"><img src="poster-04.png" alt="Editorial Magazine" loading="lazy"></div><div class="label">04 · Editorial (Lambo)</div></a>
-  <a class="card" href="poster-05.png"><div class="thumb"><img src="poster-05.png" alt="Bold Minimal" loading="lazy"></div><div class="label">05 · Bold Minimal (Black)</div></a>
-  <a class="card" href="poster-06.png"><div class="thumb"><img src="poster-06.png" alt="Luxury Dark" loading="lazy"></div><div class="label">06 · Luxury (Benz AMG)</div></a>
+
+<div class="filter">
+  <button class="active" onclick="filter('all')">All</button>
+  <button onclick="filter('ferrari')">Ferrari</button>
+  <button onclick="filter('lambo')">Lamborghini</button>
+  <button onclick="filter('benz')">Mercedes-AMG</button>
+  <button onclick="filter('black')">Black Edition</button>
 </div>
-<footer>© 2026 · Designed with licensed Unsplash photography</footer>
+
+<p class="count">12 DESIGNS · 5 CARS · 6 STYLES</p>
+
+<div class="grid" id="grid">
+  <a class="card" data-car="ferrari" href="poster-01.png"><div class="thumb"><img src="poster-01.png" alt="Apple Minimal"><span class="car-tag">Ferrari</span></div><div class="label">01 · Apple Minimal</div></a>
+  <a class="card" data-car="lambo" href="poster-02.png"><div class="thumb"><img src="poster-02.png" alt="Kinfolk"><span class="car-tag">Lambo</span></div><div class="label">02 · Kinfolk Editorial</div></a>
+  <a class="card" data-car="benz" href="poster-03.png"><div class="thumb"><img src="poster-03.png" alt="Swiss Grid"><span class="car-tag">Benz AMG</span></div><div class="label">03 · Swiss Grid</div></a>
+  <a class="card" data-car="lambo" href="poster-04.png"><div class="thumb"><img src="poster-04.png" alt="Editorial"><span class="car-tag">Lambo</span></div><div class="label">04 · Editorial Magazine</div></a>
+  <a class="card" data-car="black" href="poster-05.png"><div class="thumb"><img src="poster-05.png" alt="Bold Minimal"><span class="car-tag">Black</span></div><div class="label">05 · Bold Minimal</div></a>
+  <a class="card" data-car="benz" href="poster-06.png"><div class="thumb"><img src="poster-06.png" alt="Luxury"><span class="car-tag">Benz AMG</span></div><div class="label">06 · Luxury Dark</div></a>
+  <a class="card" data-car="benz" href="poster-07.png"><div class="thumb"><img src="poster-07.png" alt="Retro Vintage"><span class="car-tag">Benz AMG</span></div><div class="label">07 · Retro Vintage</div></a>
+  <a class="card" data-car="lambo" href="poster-08.png"><div class="thumb"><img src="poster-08.png" alt="Modern Split"><span class="car-tag">Lambo</span></div><div class="label">08 · Modern Split</div></a>
+  <a class="card" data-car="benz" href="poster-09.png"><div class="thumb"><img src="poster-09.png" alt="Cinematic"><span class="car-tag">Benz AMG</span></div><div class="label">09 · Cinematic</div></a>
+  <a class="card" data-car="ferrari" href="poster-10.png"><div class="thumb"><img src="poster-10.png" alt="Minimal Type"><span class="car-tag">Ferrari</span></div><div class="label">10 · Minimal Type</div></a>
+  <a class="card" data-car="lambo" href="poster-11.png"><div class="thumb"><img src="poster-11.png" alt="Collage"><span class="car-tag">Lambo</span></div><div class="label">11 · Collage Impact</div></a>
+  <a class="card" data-car="benz" href="poster-12.png"><div class="thumb"><img src="poster-12.png" alt="Clean Modern"><span class="car-tag">Benz AMG</span></div><div class="label">12 · Clean Modern</div></a>
+</div>
+
+<footer>© 2026 · Professional Supercar Poster Designs · 12 Styles · 5 Cars · Licensed Unsplash Photography</footer>
+
+<script>
+function filter(car) {
+  document.querySelectorAll('.filter button').forEach(b => b.classList.remove('active'));
+  event.target.classList.add('active');
+  document.querySelectorAll('.card').forEach(card => {
+    if (car === 'all' || card.dataset.car === car) {
+      card.style.display = '';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+</script>
 </body>
 </html>
